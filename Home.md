@@ -7,4 +7,4 @@ Welcome to the geral--grupo-6 wiki!
 <li><a></li>
 </ul>
 
-[![Gmail Badge](https://img.shields.io/badge/-Requisitos%20Funcionais-green)]()
+[![Gmail Badge](https://img.shields.io/badge/-Requisitos%20Funcionais-green)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Requisitos-Funcionais)
