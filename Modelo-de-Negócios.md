@@ -1,1 +1,95 @@
-Teste
+MODELO DE NEGÓCIO 
+
+
+Antes de começar a falar do modelo de negócio do aplicativo UBER, é importante relatar algumas curiosidades sobre ele: 
+
+A princípio o Uber foi inicialmente chamado de “UberCab”. Originalmente, o aplicativo só tinha a opção de chamar um carro preto de luxo.
+
+Fundadores - Garrett Camp, Oscar Salazar, Travis Kalanick    
+Ano da Fundação - março de 2009
+Sede - Área da Baía de São Francisco, EUA
+Razão Social - Uber Technologies Inc. (Crunchbase)
+
+Modelo de Negócio: 
+
+    O Uber é uma Plataforma MULTILATERAL que conecta motoristas cadastrados na plataforma a pessoas (usuários da plataforma) que precisam de transporte privado sob demanda.  Oferecendo uma teia de transporte constituída por um conjunto de motoristas e passageiros conectados pelo seu aplicativo mobile; 
+
+   A Uber oferece uma plataforma tecnológica para que motoristas parceiros se conectem de forma fácil e descomplicada a usuários que buscam viagens acessíveis e confiáveis. Acreditam que, para encarar o desafio da mobilidade nas grandes cidades, é preciso oferecer uma gama cada vez mais ampla de opções de mobilidade às pessoas. Uber é mais um modo de se locomover na cidade.  Possibilitam motoristas profissionais terem oportunidades de ganhar dinheiro conectando-os com usuários que desejam se deslocar pela cidade. Geram potencial para diminuir a necessidade de se ter um carro, colaborando assim para a diminuição dos congestionamentos nas grandes cidades.
+
+   A plataforma oferece um Feedback constante entre usuário – motorista parceiro. Para que um usuário possa continuar usando seu serviço ele necessita ter uma nota mínima de aprovação (4,6), nota essa atribuída pelo motorista após o término da viagem, caso contrário, o usuário será desconectado da plataforma. O mesmo acontece com motoristas que não mantêm uma nota mínima de aprovação por parte dos usuários parceiros. O Uber é apenas o expoente  da mudança econômica mundial, na qual se encaixa em um modelo de negócio chamado "Economia Compartilhada”.
+
+
+
+
+** Proposta de Valor: Usuários X Motoristas **
+
+*Proposta de valor do Uber para passageiros*
+
+1.Reservas de táxi sob demanda (conveniente);
+2.Rastreamento em tempo real;
+3.ETAs precisos;
+4.Passeios sem dinheiro;
+5.Menor tempo de espera por uma carona;
+6.Preços iniciais;
+7.Múltiplas opções de passeio;
+
+*Propostas de valor do Uber para motoristas:*
+
+1.Flexibilidade para dirigir em seus próprios termos;
+2.Melhor renda;
+3.Reduza o tempo ocioso para obter novas viagens;
+4.Sessões de treinamento;
+5.Assistência na obtenção de empréstimos para veículos;
+6.Melhor alocação de viagem;
+ 
+
+Receitas da Uber: Como a plataforma ganha dinheiro:
+
+
+A composição do preço final da viagem é sempre feita por uma equação:
+
+                               Soma do valor inicial + Valor por Km + Valor por minuto do trajeto = Valor Total 
+
+    Em algumas cidades está disponível o “preço definido”, onde o usuário é informado sobre o exato valor da viagem antes de solicitar um uber. O Uber  antes não permitia que pagamentos fossem feitos diretamente aos motoristas. Clientes pagavam pela corrida através de um cartão de crédito cadastrado no aplicativo. Aqui no Brasil, a plataforma foi atualizada para que motoristas pudessem receber dinheiro físico também, além do cartão de crédito.	Cabe a Uber processar o pagamento e transferir o dinheiro ao motorista quando a transação é feita por cartão de crédito.. Isso garante comodidade aos passageiros e aos motoristas que não precisam ter troco. Caso a viagem seja feita em pagamento à vista e o motorista não tiver troco, a Uber paga o valor da viagem ao motorista e cobra ao passageiro na próxima viagem. 
+Uber possui um sistema de tarifa variável na qual incide um multiplicador com base na oferta e demanda. Isso faz com que em um momento de alta demanda (ex: horário do rush ou dia chuvoso) a tarifa do Uber pode ficar de 1,5 a até 30 (ou mais) vezes mais cara.
+
+  **Dados que geram valor:**
+ 
+    Os próprios usuários, motoristas, fornecem dados que geram valor para o Uber – não durante a corrida, e sim quando ele está à espera de um chamado e não ganha dinheiro nenhum. Motoristas de Uber dão a esse tempo sem corridas o nome de "quilometragem morta". É quando eles passam o tempo circulando pelas ruas no aguardo do próximo pedido ou dirigem de uma área pouco movimentada para uma área mais movimentada. Embora essa quilometragem morta não seja paga, os dados que o motorista gera durante o período são muito valiosos para o Uber. 
+	Esses dados colhidos pela Uber são autorizados pelos próprios usuários e motoristas ao assinarem o termo de uso do App:
+
+                                                                 “ 2- Dados criados durante o uso dos nossos serviços. Isso inclui:
+                                                                             Dados de localização (motorista e entregador parceiro): a Uber coleta esses 
+                                                                           dados quando seu app é executado em primeiro plano (está aberto e na tela) ou 
+                                                                           em segundo plano (aberto mas fora da tela) no dispositivo móvel desses 
+                                                                           indivíduos.
+                                                                             Dados de localização (usuários e destinatários de entregas): coletamos dados 
+                                                                           de localização precisos ou aproximados dos dispositivos móveis dos usuários e 
+                                                                           destinatários de entregas quando eles nos dão permissão. A Uber coleta 
+                                                                           esses dados desde o momento em que uma viagem ou entrega é solicitada até sua 
+                                                                           conclusão e quando o app é executado em primeiro plano no dispositivo móvel. 
+                                                                           Usamos esses dados para aprimorar o uso dos nossos apps, inclusive para 
+                                                                           melhorar locais de partida e retirada, ativar recursos de segurança, além de 
+                                                                           prevenir e detectar fraudes.
+                                                                             * A Uber coleta os dados de localização do motorista parceiro durante a 
+                                                                           viagem e os vincula à conta do usuário, mesmo que o usuário não tenha nos 
+                                                                           permitido coletar os dados de localização do seu dispositivo. Isso nos permite 
+                                                                           oferecer serviços aos usuários, como gerar recibos e prestar suporte ao 
+                                                                           cliente.
+                                                                             * Dados de transação: coletamos informações de transações relacionadas ao 
+                                                                           uso de nossos serviços, inclusive o tipo de serviço solicitado ou prestado, 
+                                                                           informações de pedidos e entregas, data e hora em que o serviço foi prestado, 
+                                                                           valor cobrado, distância percorrida e forma de pagamento. Além disso, se 
+                                                                           alguém usar seu código promocional, podemos associar seu nome a essa pessoa.”
+
+
+Financiamento total -  O projeto teve um financiamento total de US $ 25,2 bilhões (em 30 rodadas de financiamento em 14 de setembro de 2020, Crunchbase )
+Principais investidores - SoftBank Vision Fund, Tencent Holdings, Toyota Motor Corporation e outros.
+Avaliação Atual - $ 120B (Fonte - Bloomberg )
+
+
+
+
+Referências:
+ 
+https://files.cercomp.ufg.br/weby/up/771/o/Midi%CC%81as_sociais_Trabalho_Uber_1.pdf?1491243878  - MÍDIAS SOCIAIS Isabela Neiva e Laion Silva 
