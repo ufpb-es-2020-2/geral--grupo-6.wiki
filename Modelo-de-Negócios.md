@@ -19,8 +19,6 @@ Modelo de Negócio:
    A plataforma oferece um Feedback constante entre usuário – motorista parceiro. Para que um usuário possa continuar usando seu serviço ele necessita ter uma nota mínima de aprovação (4,6), nota essa atribuída pelo motorista após o término da viagem, caso contrário, o usuário será desconectado da plataforma. O mesmo acontece com motoristas que não mantêm uma nota mínima de aprovação por parte dos usuários parceiros. O Uber é apenas o expoente  da mudança econômica mundial, na qual se encaixa em um modelo de negócio chamado "Economia Compartilhada”.
 
 
-
-
 ** Proposta de Valor: Usuários X Motoristas **
 
 *Proposta de valor do Uber para passageiros*
@@ -56,31 +54,31 @@ Uber possui um sistema de tarifa variável na qual incide um multiplicador com b
   **Dados que geram valor:**
  
     Os próprios usuários, motoristas, fornecem dados que geram valor para o Uber – não durante a corrida, e sim quando ele está à espera de um chamado e não ganha dinheiro nenhum. Motoristas de Uber dão a esse tempo sem corridas o nome de "quilometragem morta". É quando eles passam o tempo circulando pelas ruas no aguardo do próximo pedido ou dirigem de uma área pouco movimentada para uma área mais movimentada. Embora essa quilometragem morta não seja paga, os dados que o motorista gera durante o período são muito valiosos para o Uber. 
-	Esses dados colhidos pela Uber são autorizados pelos próprios usuários e motoristas ao assinarem o termo de uso do App:
+    Esses dados colhidos pela Uber são autorizados pelos próprios usuários e motoristas ao assinarem o termo de uso do App:
 
-                                                                 “ 2- Dados criados durante o uso dos nossos serviços. Isso inclui:
-                                                                             Dados de localização (motorista e entregador parceiro): a Uber coleta esses 
-                                                                           dados quando seu app é executado em primeiro plano (está aberto e na tela) ou 
-                                                                           em segundo plano (aberto mas fora da tela) no dispositivo móvel desses 
-                                                                           indivíduos.
-                                                                             Dados de localização (usuários e destinatários de entregas): coletamos dados 
-                                                                           de localização precisos ou aproximados dos dispositivos móveis dos usuários e 
-                                                                           destinatários de entregas quando eles nos dão permissão. A Uber coleta 
-                                                                           esses dados desde o momento em que uma viagem ou entrega é solicitada até sua 
-                                                                           conclusão e quando o app é executado em primeiro plano no dispositivo móvel. 
-                                                                           Usamos esses dados para aprimorar o uso dos nossos apps, inclusive para 
-                                                                           melhorar locais de partida e retirada, ativar recursos de segurança, além de 
-                                                                           prevenir e detectar fraudes.
-                                                                             * A Uber coleta os dados de localização do motorista parceiro durante a 
-                                                                           viagem e os vincula à conta do usuário, mesmo que o usuário não tenha nos 
-                                                                           permitido coletar os dados de localização do seu dispositivo. Isso nos permite 
-                                                                           oferecer serviços aos usuários, como gerar recibos e prestar suporte ao 
-                                                                           cliente.
-                                                                             * Dados de transação: coletamos informações de transações relacionadas ao 
-                                                                           uso de nossos serviços, inclusive o tipo de serviço solicitado ou prestado, 
-                                                                           informações de pedidos e entregas, data e hora em que o serviço foi prestado, 
-                                                                           valor cobrado, distância percorrida e forma de pagamento. Além disso, se 
-                                                                           alguém usar seu código promocional, podemos associar seu nome a essa pessoa.”
+                                              “ - Dados criados durante o uso dos nossos serviços. Isso inclui:
+                                                             * Dados de localização (motorista e entregador parceiro): a Uber coleta esses 
+                                                           dados quando seu app é executado em primeiro plano (está aberto e na tela) ou 
+                                                           em segundo plano (aberto mas fora da tela) no dispositivo móvel desses 
+                                                           indivíduos.
+                                                             * Dados de localização (usuários e destinatários de entregas): coletamos dados 
+                                                           de localização precisos ou aproximados dos dispositivos móveis dos usuários e 
+                                                           destinatários de entregas quando eles nos dão permissão. A Uber coleta 
+                                                           esses dados desde o momento em que uma viagem ou entrega é solicitada até sua 
+                                                           conclusão e quando o app é executado em primeiro plano no dispositivo móvel. 
+                                                           Usamos esses dados para aprimorar o uso dos nossos apps, inclusive para 
+                                                           melhorar locais de partida e retirada, ativar recursos de segurança, além de 
+                                                           prevenir e detectar fraudes.
+                                                             * A Uber coleta os dados de localização do motorista parceiro durante a 
+                                                           viagem e os vincula à conta do usuário, mesmo que o usuário não tenha nos 
+                                                           permitido coletar os dados de localização do seu dispositivo. Isso nos permite 
+                                                           oferecer serviços aos usuários, como gerar recibos e prestar suporte ao 
+                                                           cliente.
+                                                             * Dados de transação: coletamos informações de transações relacionadas ao 
+                                                           uso de nossos serviços, inclusive o tipo de serviço solicitado ou prestado, 
+                                                           informações de pedidos e entregas, data e hora em que o serviço foi prestado, 
+                                                           valor cobrado, distância percorrida e forma de pagamento. Além disso, se 
+                                                           alguém usar seu código promocional, podemos associar seu nome a essa pessoa.”
 
 
 Financiamento total -  O projeto teve um financiamento total de US $ 25,2 bilhões (em 30 rodadas de financiamento em 14 de setembro de 2020, Crunchbase )
