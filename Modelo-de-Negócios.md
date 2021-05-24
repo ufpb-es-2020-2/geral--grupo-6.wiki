@@ -23,22 +23,22 @@ Razão Social - Uber Technologies Inc. (Crunchbase)
 
 ## Proposta de valor do Uber para passageiros
 
-1.Reservas de táxi sob demanda (conveniente);
-2.Rastreamento em tempo real;
-3.ETAs precisos;
-4.Passeios sem dinheiro;
-5.Menor tempo de espera por uma carona;
-6.Preços iniciais;
-7.Múltiplas opções de passeio;
+*   Reservas de táxi sob demanda (conveniente);
+*   Rastreamento em tempo real;
+*   ETAs precisos;
+*   Passeios sem dinheiro;
+*   Menor tempo de espera por uma carona;
+*   Preços iniciais;
+*   Múltiplas opções de passeio;
 
 ## Propostas de valor do Uber para motoristas: 
 
-1.Flexibilidade para dirigir em seus próprios termos;
-2.Melhor renda;
-3.Reduza o tempo ocioso para obter novas viagens;
-4.Sessões de treinamento;
-5.Assistência na obtenção de empréstimos para veículos;
-6.Melhor alocação de viagem;
+*   Flexibilidade para dirigir em seus próprios termos;
+*   Melhor renda;
+*   Reduza o tempo ocioso para obter novas viagens;
+*   Sessões de treinamento;
+*   Assistência na obtenção de empréstimos para veículos;
+*   Melhor alocação de viagem;
  
 
 ## Receitas da Uber: Como a plataforma ganha dinheiro:
