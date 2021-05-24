@@ -81,10 +81,38 @@ Uber possui um sistema de tarifa variável na qual incide um multiplicador com b
                                                            alguém usar seu código promocional, podemos associar seu nome a essa pessoa.”
 
 
-Financiamento total -  O projeto teve um financiamento total de US $ 25,2 bilhões (em 30 rodadas de financiamento em 14 de setembro de 2020, Crunchbase )
-Principais investidores - SoftBank Vision Fund, Tencent Holdings, Toyota Motor Corporation e outros.
-Avaliação Atual - $ 120B (Fonte - Bloomberg )
+Fontes de Receita da Uber
 
+O projeto da Uber nasceu em março de 2009,  teve um financiamento total de US $ 25,2 bilhões  para a continuidade do projeto (em 30 rodadas de financiamento em 14 de setembro de 2020, Crunchbase ). 
+
+Logo abaixo podemos observar dados relativos aos  principais investidores da uber: 
+
+![](https://lh3.googleusercontent.com/rf2oMtepqrgJSkmCrrQX-m2l5YZyQktmuYPYrbIMRYTjNVoc5Nvk44CqPyn00mjU9wwI88Xa7VKF8NjiKH6NrXN4wCk9IXNIMl9qfUuak90fgkXl1OXATnY9xCXL7Ofpg6nUqe8D)
+
+                                                 					(Fonte: Crunchbase)
+
+      Dentre os principais investidores, destacam-se SoftBank Vision Fund com $7,7 e 1,3 Bilhões de dólares investidos em 28 de dezembro de 2017,  Tencent Holdings com $600 milhões de dólares em 23 de maio de 2018, Toyota Motor Corporation com $500 milhões de dólares em 27 de agosto de 2018 e outros. Atualmente, a Uber é financiada por 113 investidores. PayPal e Asas Capital são os investidores mais recentes.  
+    A Uber conta também com acionistas individuais, os principais são: Dara Khosrowshahi, Tony West e Nelson J. Chai. 
+    Conta também com acionistas institucionais, são eles: SB Investment Advisers (UK) Ltd, que possui 222,2 milhões de ações da Uber, representando 12,6% do total de ações em circulação.  Morgan Stanley possui 101,5 milhões de ações da Uber, representando 5,8% do total de ações em circulação. E por último FMR LLC, que opera sob o nome de Fidelity, possui 82,3 milhões de ações da Uber, o que representa 4,7% da propriedade total. 
+ 
+Investimentos da Uber:
+
+
+A Uber fez 16 investimentos em empresas diversificadas.. Seu investimento mais recente foi em 2 de março de 2021, quando investiu na Servir Robótica (empresa que conecta as pessoas com o que elas precisam localmente por meio de robôs projetados para servir às pessoas).
+
+ 
+ 
+ 
+Investimento em diversidade:
+A Uber fez 2 investimentos em diversidade. O investimento mais recente em diversidade foi em 10 de dezembro de 2019, quando investiu na Yumi (empresa que oferece um programa de entrega de refeições para a primeira infância com base científica)  $8M de dólares. 
+ 
+ 
+ 
+
+Aquisições:
+A Uber adquiriu 13 organizações nos últimos anos. Sua aquisição mais recente foi “Drizly”, em 2 de fevereiro de 2021. Eles adquiriram a Drizly  por $1.1Bilhão. A empresa está no mercado de bebidas alcoólicas que oferece uma variedade de cervejas, vinhos e destilados online e realiza entregas. A ideia agora é adicionar a seleção de bebidas alcoólicas do Drizly ao aplicativo Uber Eats, junto com as refeições e mantimentos.
+ 
+ 
 
 
 
