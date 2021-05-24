@@ -91,7 +91,7 @@ Logo abaixo podemos observar dados relativos aos  principais investidores da ube
                                                  					(Fonte: Crunchbase)
 
 
-    <p align="justify"> Dentre os principais investidores, destacam-se SoftBank Vision Fund com $7,7 e 1,3 Bilhões de dólares investidos em 28 de dezembro de 2017,  Tencent Holdings com $600 milhões de dólares em 23 de maio de 2018, Toyota Motor Corporation com $500 milhões de dólares em 27 de agosto de 2018 e outros. Atualmente, a Uber é financiada por 113 investidores. PayPal e Asas Capital são os investidores mais recentes.<\p>
+    Dentre os principais investidores, destacam-se SoftBank Vision Fund com $7,7 e 1,3 Bilhões de dólares investidos em 28 de dezembro de 2017,  Tencent Holdings com $600 milhões de dólares em 23 de maio de 2018, Toyota Motor Corporation com $500 milhões de dólares em 27 de agosto de 2018 e outros. Atualmente, a Uber é financiada por 113 investidores. PayPal e Asas Capital são os investidores mais recentes.
   
     A Uber conta também com acionistas individuais, os principais são: Dara Khosrowshahi, Tony West e Nelson J. Chai. 
 
