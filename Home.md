@@ -5,9 +5,9 @@ Bem-vindo ao wiki do Grupo 6!
 ## Sumário
 
 [![Apresentação Badge](https://img.shields.io/badge/-Apresentação-gray)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Home/_edit#apresenta%C3%A7%C3%A3o)
-[![Modelo de Negocio Badge](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Modelo-de-Neg%C3%B3cios)
+[![Modelo de Negocio Badge](https://img.shields.io/badge/-Modelo%20de%20Negocios-Blue)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Modelo-de-Neg%C3%B3cios)
 [![Desenvolvimento de Software Badge](https://img.shields.io/badge/-Desenvolvimento%20de%20Software-blue)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Desenvolvimento-de-Software)
-[![Requisitos Funcionais e Não Funcionais Badge](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Requisitos-Funcionais-e-N%C3%A3o-Funcionais)
+[![Requisitos Funcionais e Não Funcionais Badge](https://img.shields.io/badge/-Requisitos%20Funcionais%20e%20N%C3%A3o%20Funcionais-orange)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Requisitos-Funcionais-e-N%C3%A3o-Funcionais)
 
 ## Apresentação
 📚 Acesso para o Slide de apresentação:
