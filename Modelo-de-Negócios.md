@@ -58,23 +58,23 @@ Razão Social - Uber Technologies Inc. (Crunchbase)
    <p align="justify"> Os próprios usuários, motoristas, fornecem dados que geram valor para o Uber – não durante a corrida, e sim quando ele está à espera de um chamado e não ganha dinheiro nenhum. Motoristas de Uber dão a esse tempo sem corridas o nome de "quilometragem morta". É quando eles passam o tempo circulando pelas ruas no aguardo do próximo pedido ou dirigem de uma área pouco movimentada para uma área mais movimentada. Embora essa quilometragem morta não seja paga, os dados que o motorista gera durante o período são muito valiosos para o Uber. <\p>
     Esses dados colhidos pela Uber são autorizados pelos próprios usuários e motoristas ao assinarem o termo de uso do App:
 
-                                              “   2- Dados criados durante o uso dos nossos serviços. Isso inclui:
-                                                              Dados de localização (motorista e entregador parceiro): a Uber coleta esses dados 
+                                                      “2- Dados criados durante o uso dos nossos serviços. Isso inclui:
+                                                            * Dados de localização (motorista e entregador parceiro): a Uber coleta esses dados 
                                                            quando seu app é executado em primeiro plano (está aberto e na tela) ou em segundo 
                                                            plano (aberto mas fora da tela) no dispositivo móvel desses indivíduos.
-                                                              Dados de localização (usuários e destinatários de entregas): coletamos dados de 
+                                                            * Dados de localização (usuários e destinatários de entregas): coletamos dados de 
                                                            localização precisos ou aproximados dos dispositivos móveis dos usuários e 
                                                            destinatários de entregas quando eles nos dão permissão.                               
-                                                              A Uber coleta esses dados desde o momento em que uma viagem ou entrega é solicitada 
+                                                            * A Uber coleta esses dados desde o momento em que uma viagem ou entrega é solicitada 
                                                            até sua conclusão e quando o app é executado em primeiro plano no dispositivo móvel. 
                                                            Usamos esses dados para aprimorar o uso dos nossos apps, inclusive para melhorar 
                                                            locais de partida e retirada, ativar recursos de segurança, além de prevenir e detectar 
                                                            fraudes.
-                                                              A Uber coleta os dados de localização do motorista parceiro durante a viagem e os 
+                                                            * A Uber coleta os dados de localização do motorista parceiro durante a viagem e os 
                                                            vincula à conta do usuário, mesmo que o usuário não tenha nos permitido coletar os 
                                                            dados de localização do seu dispositivo. Isso nos permite oferecer serviços aos 
                                                            usuários, como gerar recibos e prestar suporte ao cliente.
-                                                              Dados de transação: coletamos informações de transações relacionadas ao uso de 
+                                                            * Dados de transação: coletamos informações de transações relacionadas ao uso de 
                                                            nossos serviços, inclusive o tipo de serviço solicitado ou prestado, informações de 
                                                            pedidos e entregas, data e hora em que o serviço foi prestado, valor cobrado, distância 
                                                            percorrida e forma de pagamento. Além disso, se alguém usar seu código promocional, 
@@ -101,9 +101,12 @@ Logo abaixo podemos observar dados relativos aos  principais investidores da ube
  
 ## Investimentos da Uber:
 
-A Uber fez 16 investimentos em empresas diversificadas.. Seu investimento mais recente foi em 2 de março de 2021, quando investiu na Servir Robótica (empresa que conecta as pessoas com o que elas precisam localmente por meio de robôs projetados para servir às pessoas).
+A Uber fez 16 investimentos em empresas diversificadas. Seu investimento mais recente foi em 2 de março de 2021, quando investiu na Servir Robótica (empresa que conecta as pessoas com o que elas precisam localmente por meio de robôs projetados para servir às pessoas).
 
 ![](https://lh4.googleusercontent.com/VBJvFD4Gsan_yk6sampnYwp2Q_Ay2mg7r2mS9shczVNeeKx1VxSEU52o4kkK2k8pwOzlBEUxBdxcZnKUr9dEH8oFyUmC_1k-pr_AccIivx6jWIXvG2MbTE2GwYHV6Jaya3mlSEo1) 
+                                             					     
+                                                                                     (Fonte: Crunchbase)
+
  
  
 ## Investimento em diversidade:
@@ -112,13 +115,15 @@ A Uber fez 2 investimentos em diversidade. O investimento mais recente em divers
 
 ![](https://lh4.googleusercontent.com/kDmZYoB3R6r4Sw2J-_Bj_LeFnUAuBhSSgvJErw0caksLSBmM2F_SuECuvqi8O52QF8iadibNdnTgGsMV4R_iHWaAfoWNzsBionnQcbdWruJr1iDYvYjfEwJzhUu8PHzPAfj5O3Az)
  
+                                             					    (Fonte: Crunchbase)
+
 ## Aquisições:
 
    <p align="justify">  A Uber adquiriu 13 organizações nos últimos anos. Sua aquisição mais recente foi “Drizly”, em 2 de fevereiro de 2021. Eles adquiriram a Drizly  por $1.1Bilhão. A empresa está no mercado de bebidas alcoólicas que oferece uma variedade de cervejas, vinhos e destilados online e realiza entregas. A ideia agora é adicionar a seleção de bebidas alcoólicas do Drizly ao aplicativo Uber Eats, junto com as refeições e mantimentos.<\p>
 
 ![](https://lh4.googleusercontent.com/ssDwQ1lYkWT5LMSW1ZADN3PXM7zQprA8BlFgn1QNY6jO94T7R3d4BYSo_pYKCzUg9jI3vN-OLsuK62UTeABWf_hi4Y1k7ctWTpj2T1JyT3f0DDUNeL_K3S6ft7BbcanG1Q_-W-My)
  
-
+                                              					    (Fonte: Crunchbase)
 
 Atualmente, a avaliação do valor da empresa gira em torno de $ 120 Bilhões de dólares (Fonte - Bloomberg)
 
