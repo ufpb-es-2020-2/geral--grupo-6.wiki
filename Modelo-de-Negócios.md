@@ -14,9 +14,9 @@ Razão Social - Uber Technologies Inc. (Crunchbase)
 
     O Uber é uma Plataforma MULTILATERAL que conecta motoristas cadastrados na plataforma a pessoas (usuários da plataforma) que precisam de transporte privado sob demanda.  Oferecendo uma teia de transporte constituída por um conjunto de motoristas e passageiros conectados pelo seu aplicativo mobile; 
 
-   A Uber oferece uma plataforma tecnológica para que motoristas parceiros se conectem de forma fácil e descomplicada a usuários que buscam viagens acessíveis e confiáveis. Acreditam que, para encarar o desafio da mobilidade nas grandes cidades, é preciso oferecer uma gama cada vez mais ampla de opções de mobilidade às pessoas. Uber é mais um modo de se locomover na cidade.  Possibilitam motoristas profissionais terem oportunidades de ganhar dinheiro conectando-os com usuários que desejam se deslocar pela cidade. Geram potencial para diminuir a necessidade de se ter um carro, colaborando assim para a diminuição dos congestionamentos nas grandes cidades.
+  <p align="justify"> A Uber oferece uma plataforma tecnológica para que motoristas parceiros se conectem de forma fácil e descomplicada a usuários que buscam viagens acessíveis e confiáveis. Acreditam que, para encarar o desafio da mobilidade nas grandes cidades, é preciso oferecer uma gama cada vez mais ampla de opções de mobilidade às pessoas. Uber é mais um modo de se locomover na cidade.  Possibilitam motoristas profissionais terem oportunidades de ganhar dinheiro conectando-os com usuários que desejam se deslocar pela cidade. Geram potencial para diminuir a necessidade de se ter um carro, colaborando assim para a diminuição dos congestionamentos nas grandes cidades.<\p>
 
-   A plataforma oferece um Feedback constante entre usuário – motorista parceiro. Para que um usuário possa continuar usando seu serviço ele necessita ter uma nota mínima de aprovação (4,6), nota essa atribuída pelo motorista após o término da viagem, caso contrário, o usuário será desconectado da plataforma. O mesmo acontece com motoristas que não mantêm uma nota mínima de aprovação por parte dos usuários parceiros. O Uber é apenas o expoente  da mudança econômica mundial, na qual se encaixa em um modelo de negócio chamado "Economia Compartilhada”.
+  <p align="justify"> A plataforma oferece um Feedback constante entre usuário – motorista parceiro. Para que um usuário possa continuar usando seu serviço ele necessita ter uma nota mínima de aprovação (4,6), nota essa atribuída pelo motorista após o término da viagem, caso contrário, o usuário será desconectado da plataforma. O mesmo acontece com motoristas que não mantêm uma nota mínima de aprovação por parte dos usuários parceiros. O Uber é apenas o expoente  da mudança econômica mundial, na qual se encaixa em um modelo de negócio chamado "Economia Compartilhada”.<\p>
 
 
 # Proposta de Valor: Usuários X Motoristas 
@@ -42,43 +42,42 @@ Razão Social - Uber Technologies Inc. (Crunchbase)
  
 
 ## Receitas da Uber: Como a plataforma ganha dinheiro:
+  A composição do preço final da viagem é sempre feita por uma equação:
+      Soma do valor inicial + Valor por Km + Valor por minuto do trajeto = Valor Total 
 
 
-    A composição do preço final da viagem é sempre feita por uma equação:
 
-                               Soma do valor inicial + Valor por Km + Valor por minuto do trajeto = Valor Total 
+<p align="justify"> Em algumas cidades está disponível o “preço definido”, onde o usuário é informado sobre o exato valor da viagem antes de solicitar um uber. O Uber  antes não permitia que pagamentos fossem feitos diretamente aos motoristas. Clientes pagavam pela corrida através de um cartão de crédito cadastrado no aplicativo. Aqui no Brasil, a plataforma foi atualizada para que motoristas pudessem receber dinheiro físico também, além do cartão de crédito.	Cabe a Uber processar o pagamento e transferir o dinheiro ao motorista quando a transação é feita por cartão de crédito.. Isso garante comodidade aos passageiros e aos motoristas que não precisam ter troco. Caso a viagem seja feita em pagamento à vista e o motorista não tiver troco, a Uber paga o valor da viagem ao motorista e cobra ao passageiro na próxima viagem.  Uber possui um sistema de tarifa variável na qual incide um multiplicador com base na oferta e demanda. Isso faz com que em um momento de alta demanda (ex: horário do rush ou dia chuvoso) a tarifa do Uber pode ficar de 1,5 a até 30 (ou mais) vezes mais cara. <\p>
 
-    Em algumas cidades está disponível o “preço definido”, onde o usuário é informado sobre o exato valor da viagem antes de solicitar um uber. O Uber  antes não permitia que pagamentos fossem feitos diretamente aos motoristas. Clientes pagavam pela corrida através de um cartão de crédito cadastrado no aplicativo. Aqui no Brasil, a plataforma foi atualizada para que motoristas pudessem receber dinheiro físico também, além do cartão de crédito.	Cabe a Uber processar o pagamento e transferir o dinheiro ao motorista quando a transação é feita por cartão de crédito.. Isso garante comodidade aos passageiros e aos motoristas que não precisam ter troco. Caso a viagem seja feita em pagamento à vista e o motorista não tiver troco, a Uber paga o valor da viagem ao motorista e cobra ao passageiro na próxima viagem. 
-Uber possui um sistema de tarifa variável na qual incide um multiplicador com base na oferta e demanda. Isso faz com que em um momento de alta demanda (ex: horário do rush ou dia chuvoso) a tarifa do Uber pode ficar de 1,5 a até 30 (ou mais) vezes mais cara.
+
 
 ## Dados que geram valor:
  
-    Os próprios usuários, motoristas, fornecem dados que geram valor para o Uber – não durante a corrida, e sim quando ele está à espera de um chamado e não ganha dinheiro nenhum. Motoristas de Uber dão a esse tempo sem corridas o nome de "quilometragem morta". É quando eles passam o tempo circulando pelas ruas no aguardo do próximo pedido ou dirigem de uma área pouco movimentada para uma área mais movimentada. Embora essa quilometragem morta não seja paga, os dados que o motorista gera durante o período são muito valiosos para o Uber. 
+   <p align="justify"> Os próprios usuários, motoristas, fornecem dados que geram valor para o Uber – não durante a corrida, e sim quando ele está à espera de um chamado e não ganha dinheiro nenhum. Motoristas de Uber dão a esse tempo sem corridas o nome de "quilometragem morta". É quando eles passam o tempo circulando pelas ruas no aguardo do próximo pedido ou dirigem de uma área pouco movimentada para uma área mais movimentada. Embora essa quilometragem morta não seja paga, os dados que o motorista gera durante o período são muito valiosos para o Uber. <\p>
     Esses dados colhidos pela Uber são autorizados pelos próprios usuários e motoristas ao assinarem o termo de uso do App:
 
-                                              “ - Dados criados durante o uso dos nossos serviços. Isso inclui:
-                                                             * Dados de localização (motorista e entregador parceiro): a Uber coleta esses 
-                                                           dados quando seu app é executado em primeiro plano (está aberto e na tela) ou 
-                                                           em segundo plano (aberto mas fora da tela) no dispositivo móvel desses 
-                                                           indivíduos.
-                                                             * Dados de localização (usuários e destinatários de entregas): coletamos dados 
-                                                           de localização precisos ou aproximados dos dispositivos móveis dos usuários e 
-                                                           destinatários de entregas quando eles nos dão permissão. A Uber coleta 
-                                                           esses dados desde o momento em que uma viagem ou entrega é solicitada até sua 
-                                                           conclusão e quando o app é executado em primeiro plano no dispositivo móvel. 
-                                                           Usamos esses dados para aprimorar o uso dos nossos apps, inclusive para 
-                                                           melhorar locais de partida e retirada, ativar recursos de segurança, além de 
-                                                           prevenir e detectar fraudes.
-                                                             * A Uber coleta os dados de localização do motorista parceiro durante a 
-                                                           viagem e os vincula à conta do usuário, mesmo que o usuário não tenha nos 
-                                                           permitido coletar os dados de localização do seu dispositivo. Isso nos permite 
-                                                           oferecer serviços aos usuários, como gerar recibos e prestar suporte ao 
-                                                           cliente.
-                                                             * Dados de transação: coletamos informações de transações relacionadas ao 
-                                                           uso de nossos serviços, inclusive o tipo de serviço solicitado ou prestado, 
-                                                           informações de pedidos e entregas, data e hora em que o serviço foi prestado, 
-                                                           valor cobrado, distância percorrida e forma de pagamento. Além disso, se 
-                                                           alguém usar seu código promocional, podemos associar seu nome a essa pessoa.”
+                                              “   2- Dados criados durante o uso dos nossos serviços. Isso inclui:
+                                                              Dados de localização (motorista e entregador parceiro): a Uber coleta esses dados 
+                                                           quando seu app é executado em primeiro plano (está aberto e na tela) ou em segundo 
+                                                           plano (aberto mas fora da tela) no dispositivo móvel desses indivíduos.
+                                                              Dados de localização (usuários e destinatários de entregas): coletamos dados de 
+                                                           localização precisos ou aproximados dos dispositivos móveis dos usuários e 
+                                                           destinatários de entregas quando eles nos dão permissão.                               
+                                                              A Uber coleta esses dados desde o momento em que uma viagem ou entrega é solicitada 
+                                                           até sua conclusão e quando o app é executado em primeiro plano no dispositivo móvel. 
+                                                           Usamos esses dados para aprimorar o uso dos nossos apps, inclusive para melhorar 
+                                                           locais de partida e retirada, ativar recursos de segurança, além de prevenir e detectar 
+                                                           fraudes.
+                                                              A Uber coleta os dados de localização do motorista parceiro durante a viagem e os 
+                                                           vincula à conta do usuário, mesmo que o usuário não tenha nos permitido coletar os 
+                                                           dados de localização do seu dispositivo. Isso nos permite oferecer serviços aos 
+                                                           usuários, como gerar recibos e prestar suporte ao cliente.
+                                                              Dados de transação: coletamos informações de transações relacionadas ao uso de 
+                                                           nossos serviços, inclusive o tipo de serviço solicitado ou prestado, informações de 
+                                                           pedidos e entregas, data e hora em que o serviço foi prestado, valor cobrado, distância 
+                                                           percorrida e forma de pagamento. Além disso, se alguém usar seu código promocional, 
+                                                           podemos associar seu nome a essa pessoa.”
+
 
 
 # Fontes de Receita da Uber
@@ -92,11 +91,11 @@ Logo abaixo podemos observar dados relativos aos  principais investidores da ube
                                                  					(Fonte: Crunchbase)
 
 
-    Dentre os principais investidores, destacam-se SoftBank Vision Fund com $7,7 e 1,3 Bilhões de dólares investidos em 28 de dezembro de 2017,  Tencent Holdings com $600 milhões de dólares em 23 de maio de 2018, Toyota Motor Corporation com $500 milhões de dólares em 27 de agosto de 2018 e outros. Atualmente, a Uber é financiada por 113 investidores. PayPal e Asas Capital são os investidores mais recentes.
+    <p align="justify"> Dentre os principais investidores, destacam-se SoftBank Vision Fund com $7,7 e 1,3 Bilhões de dólares investidos em 28 de dezembro de 2017,  Tencent Holdings com $600 milhões de dólares em 23 de maio de 2018, Toyota Motor Corporation com $500 milhões de dólares em 27 de agosto de 2018 e outros. Atualmente, a Uber é financiada por 113 investidores. PayPal e Asas Capital são os investidores mais recentes.<\p>
   
     A Uber conta também com acionistas individuais, os principais são: Dara Khosrowshahi, Tony West e Nelson J. Chai. 
 
-    Conta também com acionistas institucionais, são eles: SB Investment Advisers (UK) Ltd, que possui 222,2 milhões de ações da Uber, representando 12,6% do total de ações em circulação.  Morgan Stanley possui 101,5 milhões de ações da Uber, representando 5,8% do total de ações em circulação. E por último FMR LLC, que opera sob o nome de Fidelity, possui 82,3 milhões de ações da Uber, o que representa 4,7% da propriedade total. 
+    <p align="justify"> Conta também com acionistas institucionais, são eles: SB Investment Advisers (UK) Ltd, que possui 222,2 milhões de ações da Uber, representando 12,6% do total de ações em circulação.  Morgan Stanley possui 101,5 milhões de ações da Uber, representando 5,8% do total de ações em circulação. E por último FMR LLC, que opera sob o nome de Fidelity, possui 82,3 milhões de ações da Uber, o que representa 4,7% da propriedade total. <\p>
  
 ## Investimentos da Uber:
 
@@ -114,9 +113,9 @@ Logo abaixo podemos observar dados relativos aos  principais investidores da ube
  
 ## Aquisições:
 
-    A Uber adquiriu 13 organizações nos últimos anos. Sua aquisição mais recente foi “Drizly”, em 2 de fevereiro de 2021. Eles adquiriram a Drizly  por $1.1Bilhão. A empresa está no mercado de bebidas alcoólicas que oferece uma variedade de cervejas, vinhos e destilados online e realiza entregas. A ideia agora é adicionar a seleção de bebidas alcoólicas do Drizly ao aplicativo Uber Eats, junto com as refeições e mantimentos.
+   <p align="justify">  A Uber adquiriu 13 organizações nos últimos anos. Sua aquisição mais recente foi “Drizly”, em 2 de fevereiro de 2021. Eles adquiriram a Drizly  por $1.1Bilhão. A empresa está no mercado de bebidas alcoólicas que oferece uma variedade de cervejas, vinhos e destilados online e realiza entregas. A ideia agora é adicionar a seleção de bebidas alcoólicas do Drizly ao aplicativo Uber Eats, junto com as refeições e mantimentos.<\p>
 
-![](https://lh5.googleusercontent.com/GB3CSzwU1X3Ikw03acFsg_PzFGCnDKBdDORxJ7xout24PnchekBRXiqicXNlHEBMnOUBAOViTk_FbOubIVxN6XTY_yL00En6sE5YbYtz)
+![](https://lh4.googleusercontent.com/ssDwQ1lYkWT5LMSW1ZADN3PXM7zQprA8BlFgn1QNY6jO94T7R3d4BYSo_pYKCzUg9jI3vN-OLsuK62UTeABWf_hi4Y1k7ctWTpj2T1JyT3f0DDUNeL_K3S6ft7BbcanG1Q_-W-My)
  
 
 
