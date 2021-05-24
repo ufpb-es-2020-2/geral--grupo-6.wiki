@@ -100,18 +100,18 @@ Investimentos da Uber:
 
 A Uber fez 16 investimentos em empresas diversificadas.. Seu investimento mais recente foi em 2 de março de 2021, quando investiu na Servir Robótica (empresa que conecta as pessoas com o que elas precisam localmente por meio de robôs projetados para servir às pessoas).
 
- 
+![](https://lh4.googleusercontent.com/VBJvFD4Gsan_yk6sampnYwp2Q_Ay2mg7r2mS9shczVNeeKx1VxSEU52o4kkK2k8pwOzlBEUxBdxcZnKUr9dEH8oFyUmC_1k-pr_AccIivx6jWIXvG2MbTE2GwYHV6Jaya3mlSEo1)
  
  
 Investimento em diversidade:
 A Uber fez 2 investimentos em diversidade. O investimento mais recente em diversidade foi em 10 de dezembro de 2019, quando investiu na Yumi (empresa que oferece um programa de entrega de refeições para a primeira infância com base científica)  $8M de dólares. 
- 
- 
- 
 
+![](https://lh4.googleusercontent.com/kDmZYoB3R6r4Sw2J-_Bj_LeFnUAuBhSSgvJErw0caksLSBmM2F_SuECuvqi8O52QF8iadibNdnTgGsMV4R_iHWaAfoWNzsBionnQcbdWruJr1iDYvYjfEwJzhUu8PHzPAfj5O3Az)
+ 
 Aquisições:
 A Uber adquiriu 13 organizações nos últimos anos. Sua aquisição mais recente foi “Drizly”, em 2 de fevereiro de 2021. Eles adquiriram a Drizly  por $1.1Bilhão. A empresa está no mercado de bebidas alcoólicas que oferece uma variedade de cervejas, vinhos e destilados online e realiza entregas. A ideia agora é adicionar a seleção de bebidas alcoólicas do Drizly ao aplicativo Uber Eats, junto com as refeições e mantimentos.
- 
+
+![](https://lh5.googleusercontent.com/GB3CSzwU1X3Ikw03acFsg_PzFGCnDKBdDORxJ7xout24PnchekBRXiqicXNlHEBMnOUBAOViTk_FbOubIVxN6XTY_yL00En6sE5YbYtz)
  
 
 
