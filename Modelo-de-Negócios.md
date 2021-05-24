@@ -101,7 +101,7 @@ Logo abaixo podemos observar dados relativos aos  principais investidores da ube
  
 ## Investimentos da Uber:
 
-A Uber fez 16 investimentos em empresas diversificadas. Seu investimento mais recente foi em 2 de março de 2021, quando investiu na Servir Robótica (empresa que conecta as pessoas com o que elas precisam localmente por meio de robôs projetados para servir às pessoas).
+<p align="justify"> A Uber fez 16 investimentos em empresas diversificadas. Seu investimento mais recente foi em 2 de março de 2021, quando investiu na Servir Robótica (empresa que conecta as pessoas com o que elas precisam localmente por meio de robôs projetados para servir às pessoas).<\p>
 
 ![](https://lh4.googleusercontent.com/VBJvFD4Gsan_yk6sampnYwp2Q_Ay2mg7r2mS9shczVNeeKx1VxSEU52o4kkK2k8pwOzlBEUxBdxcZnKUr9dEH8oFyUmC_1k-pr_AccIivx6jWIXvG2MbTE2GwYHV6Jaya3mlSEo1) 
                                              					     
@@ -111,7 +111,7 @@ A Uber fez 16 investimentos em empresas diversificadas. Seu investimento mais re
  
 ## Investimento em diversidade:
 
-A Uber fez 2 investimentos em diversidade. O investimento mais recente em diversidade foi em 10 de dezembro de 2019, quando investiu na Yumi (empresa que oferece um programa de entrega de refeições para a primeira infância com base científica)  $8M de dólares. 
+<p align="justify"> A Uber fez 2 investimentos em diversidade. O investimento mais recente em diversidade foi em 10 de dezembro de 2019, quando investiu na Yumi (empresa que oferece um programa de entrega de refeições para a primeira infância com base científica)  $8M de dólares. <\p>
 
 ![](https://lh4.googleusercontent.com/kDmZYoB3R6r4Sw2J-_Bj_LeFnUAuBhSSgvJErw0caksLSBmM2F_SuECuvqi8O52QF8iadibNdnTgGsMV4R_iHWaAfoWNzsBionnQcbdWruJr1iDYvYjfEwJzhUu8PHzPAfj5O3Az)
  
