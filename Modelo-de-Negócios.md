@@ -12,11 +12,13 @@ Razão Social - Uber Technologies Inc. (Crunchbase)
 
 ## Modelo de Negócio: 
 
-    O Uber é uma Plataforma MULTILATERAL que conecta motoristas cadastrados na plataforma a pessoas (usuários da plataforma) que precisam de transporte privado sob demanda.  Oferecendo uma teia de transporte constituída por um conjunto de motoristas e passageiros conectados pelo seu aplicativo mobile; 
+ <p align="justify"> O Uber é uma Plataforma MULTILATERAL que conecta motoristas cadastrados na plataforma a pessoas (usuários da plataforma) que precisam de transporte privado sob demanda.  Oferecendo uma teia de transporte constituída por um conjunto de motoristas e passageiros conectados pelo seu aplicativo mobile.<\p>
 
   <p align="justify"> A Uber oferece uma plataforma tecnológica para que motoristas parceiros se conectem de forma fácil e descomplicada a usuários que buscam viagens acessíveis e confiáveis. Acreditam que, para encarar o desafio da mobilidade nas grandes cidades, é preciso oferecer uma gama cada vez mais ampla de opções de mobilidade às pessoas. Uber é mais um modo de se locomover na cidade.  Possibilitam motoristas profissionais terem oportunidades de ganhar dinheiro conectando-os com usuários que desejam se deslocar pela cidade. Geram potencial para diminuir a necessidade de se ter um carro, colaborando assim para a diminuição dos congestionamentos nas grandes cidades.<\p>
 
   <p align="justify"> A plataforma oferece um Feedback constante entre usuário – motorista parceiro. Para que um usuário possa continuar usando seu serviço ele necessita ter uma nota mínima de aprovação (4,6), nota essa atribuída pelo motorista após o término da viagem, caso contrário, o usuário será desconectado da plataforma. O mesmo acontece com motoristas que não mantêm uma nota mínima de aprovação por parte dos usuários parceiros. O Uber é apenas o expoente  da mudança econômica mundial, na qual se encaixa em um modelo de negócio chamado "Economia Compartilhada”.<\p>
+
+<li> “ Passageiros ” geram a demanda, “ Drivers ” suprem a demanda e “ Uber ” atua como o mercado / facilitador para fazer tudo acontecer perfeitamente em uma plataforma móvel.<\li>
 
 
 # Proposta de Valor: Usuários X Motoristas 
@@ -43,7 +45,7 @@ Razão Social - Uber Technologies Inc. (Crunchbase)
 
 ## Receitas da Uber: Como a plataforma ganha dinheiro:
   A composição do preço final da viagem é sempre feita por uma equação:
-      Soma do valor inicial + Valor por Km + Valor por minuto do trajeto = Valor Total 
+   <li> Soma do valor inicial + Valor por Km + Valor por minuto do trajeto = Valor Total <\li> 
 
 
 
@@ -91,23 +93,22 @@ Logo abaixo podemos observar dados relativos aos  principais investidores da ube
                                                  					(Fonte: Crunchbase)
 
 
-    Dentre os principais investidores, destacam-se SoftBank Vision Fund com $7,7 e 1,3 Bilhões de dólares investidos em 28 de dezembro de 2017,  Tencent Holdings com $600 milhões de dólares em 23 de maio de 2018, Toyota Motor Corporation com $500 milhões de dólares em 27 de agosto de 2018 e outros. Atualmente, a Uber é financiada por 113 investidores. PayPal e Asas Capital são os investidores mais recentes.
-  
-    A Uber conta também com acionistas individuais, os principais são: Dara Khosrowshahi, Tony West e Nelson J. Chai. 
 
-    <p align="justify"> Conta também com acionistas institucionais, são eles: SB Investment Advisers (UK) Ltd, que possui 222,2 milhões de ações da Uber, representando 12,6% do total de ações em circulação.  Morgan Stanley possui 101,5 milhões de ações da Uber, representando 5,8% do total de ações em circulação. E por último FMR LLC, que opera sob o nome de Fidelity, possui 82,3 milhões de ações da Uber, o que representa 4,7% da propriedade total. <\p>
+  <p align="justify"> Dentre os principais investidores, destacam-se SoftBank Vision Fund com $7,7 e 1,3 Bilhões de dólares investidos em 28 de dezembro de 2017,  Tencent Holdings com $600 milhões de dólares em 23 de maio de 2018, Toyota Motor Corporation com $500 milhões de dólares em 27 de agosto de 2018 e outros. Atualmente, a Uber é financiada por 113 investidores. PayPal e Asas Capital são os investidores mais recentes.<\p>
+  A Uber conta também com acionistas individuais, os principais são: Dara Khosrowshahi, Tony West e Nelson J. Chai. 
+
+ <p align="justify"> Conta também com acionistas institucionais, são eles: SB Investment Advisers (UK) Ltd, que possui 222,2 milhões de ações da Uber, representando 12,6% do total de ações em circulação.  Morgan Stanley possui 101,5 milhões de ações da Uber, representando 5,8% do total de ações em circulação. E por último FMR LLC, que opera sob o nome de Fidelity, possui 82,3 milhões de ações da Uber, o que representa 4,7% da propriedade total. <\p>
  
 ## Investimentos da Uber:
 
+A Uber fez 16 investimentos em empresas diversificadas.. Seu investimento mais recente foi em 2 de março de 2021, quando investiu na Servir Robótica (empresa que conecta as pessoas com o que elas precisam localmente por meio de robôs projetados para servir às pessoas).
 
-    A Uber fez 16 investimentos em empresas diversificadas.. Seu investimento mais recente foi em 2 de março de 2021, quando investiu na Servir Robótica (empresa que conecta as pessoas com o que elas precisam localmente por meio de robôs projetados para servir às pessoas).
-
-![](https://lh4.googleusercontent.com/VBJvFD4Gsan_yk6sampnYwp2Q_Ay2mg7r2mS9shczVNeeKx1VxSEU52o4kkK2k8pwOzlBEUxBdxcZnKUr9dEH8oFyUmC_1k-pr_AccIivx6jWIXvG2MbTE2GwYHV6Jaya3mlSEo1)
+![](https://lh4.googleusercontent.com/VBJvFD4Gsan_yk6sampnYwp2Q_Ay2mg7r2mS9shczVNeeKx1VxSEU52o4kkK2k8pwOzlBEUxBdxcZnKUr9dEH8oFyUmC_1k-pr_AccIivx6jWIXvG2MbTE2GwYHV6Jaya3mlSEo1) 
  
  
 ## Investimento em diversidade:
 
-    A Uber fez 2 investimentos em diversidade. O investimento mais recente em diversidade foi em 10 de dezembro de 2019, quando investiu na Yumi (empresa que oferece um programa de entrega de refeições para a primeira infância com base científica)  $8M de dólares. 
+A Uber fez 2 investimentos em diversidade. O investimento mais recente em diversidade foi em 10 de dezembro de 2019, quando investiu na Yumi (empresa que oferece um programa de entrega de refeições para a primeira infância com base científica)  $8M de dólares. 
 
 ![](https://lh4.googleusercontent.com/kDmZYoB3R6r4Sw2J-_Bj_LeFnUAuBhSSgvJErw0caksLSBmM2F_SuECuvqi8O52QF8iadibNdnTgGsMV4R_iHWaAfoWNzsBionnQcbdWruJr1iDYvYjfEwJzhUu8PHzPAfj5O3Az)
  
@@ -123,4 +124,8 @@ Atualmente, a avaliação do valor da empresa gira em torno de $ 120 Bilhões de
 
 # Referências:
  
-https://files.cercomp.ufg.br/weby/up/771/o/Midi%CC%81as_sociais_Trabalho_Uber_1.pdf?1491243878  - MÍDIAS SOCIAIS Isabela Neiva e Laion Silva 
+* https://files.cercomp.ufg.br/weby/up/771/o/Midi%CC%81as_sociais_Trabalho_Uber_1.pdf?1491243878  - MÍDIAS SOCIAIS Isabela Neiva e Laion Silva 
+* https://www.crunchbase.com/organization/uber/company_financials - Crunchbase
+* https://www.investopedia.com/insights/ubers-top-investors/ - Investopedia
+* https://olhardigital.com.br/2021/02/02/pro/uber-compra-app-bebidas-drizly-us-11-bilhao/ - Olhardigital
+* https://www.bloomberg.com/news/articles/2018-10-16/uber-valued-at-120-billion-in-an-ipo-maybe - Bloomberg
