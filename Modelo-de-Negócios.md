@@ -91,30 +91,36 @@ Logo abaixo podemos observar dados relativos aos  principais investidores da ube
 
                                                  					(Fonte: Crunchbase)
 
-      Dentre os principais investidores, destacam-se SoftBank Vision Fund com $7,7 e 1,3 Bilhões de dólares investidos em 28 de dezembro de 2017,  Tencent Holdings com $600 milhões de dólares em 23 de maio de 2018, Toyota Motor Corporation com $500 milhões de dólares em 27 de agosto de 2018 e outros. Atualmente, a Uber é financiada por 113 investidores. PayPal e Asas Capital são os investidores mais recentes.  
+
+    Dentre os principais investidores, destacam-se SoftBank Vision Fund com $7,7 e 1,3 Bilhões de dólares investidos em 28 de dezembro de 2017,  Tencent Holdings com $600 milhões de dólares em 23 de maio de 2018, Toyota Motor Corporation com $500 milhões de dólares em 27 de agosto de 2018 e outros. Atualmente, a Uber é financiada por 113 investidores. PayPal e Asas Capital são os investidores mais recentes.
+  
     A Uber conta também com acionistas individuais, os principais são: Dara Khosrowshahi, Tony West e Nelson J. Chai. 
+
     Conta também com acionistas institucionais, são eles: SB Investment Advisers (UK) Ltd, que possui 222,2 milhões de ações da Uber, representando 12,6% do total de ações em circulação.  Morgan Stanley possui 101,5 milhões de ações da Uber, representando 5,8% do total de ações em circulação. E por último FMR LLC, que opera sob o nome de Fidelity, possui 82,3 milhões de ações da Uber, o que representa 4,7% da propriedade total. 
  
 Investimentos da Uber:
 
 
-A Uber fez 16 investimentos em empresas diversificadas.. Seu investimento mais recente foi em 2 de março de 2021, quando investiu na Servir Robótica (empresa que conecta as pessoas com o que elas precisam localmente por meio de robôs projetados para servir às pessoas).
+    A Uber fez 16 investimentos em empresas diversificadas.. Seu investimento mais recente foi em 2 de março de 2021, quando investiu na Servir Robótica (empresa que conecta as pessoas com o que elas precisam localmente por meio de robôs projetados para servir às pessoas).
 
 ![](https://lh4.googleusercontent.com/VBJvFD4Gsan_yk6sampnYwp2Q_Ay2mg7r2mS9shczVNeeKx1VxSEU52o4kkK2k8pwOzlBEUxBdxcZnKUr9dEH8oFyUmC_1k-pr_AccIivx6jWIXvG2MbTE2GwYHV6Jaya3mlSEo1)
  
  
 Investimento em diversidade:
-A Uber fez 2 investimentos em diversidade. O investimento mais recente em diversidade foi em 10 de dezembro de 2019, quando investiu na Yumi (empresa que oferece um programa de entrega de refeições para a primeira infância com base científica)  $8M de dólares. 
+
+    A Uber fez 2 investimentos em diversidade. O investimento mais recente em diversidade foi em 10 de dezembro de 2019, quando investiu na Yumi (empresa que oferece um programa de entrega de refeições para a primeira infância com base científica)  $8M de dólares. 
 
 ![](https://lh4.googleusercontent.com/kDmZYoB3R6r4Sw2J-_Bj_LeFnUAuBhSSgvJErw0caksLSBmM2F_SuECuvqi8O52QF8iadibNdnTgGsMV4R_iHWaAfoWNzsBionnQcbdWruJr1iDYvYjfEwJzhUu8PHzPAfj5O3Az)
  
 Aquisições:
-A Uber adquiriu 13 organizações nos últimos anos. Sua aquisição mais recente foi “Drizly”, em 2 de fevereiro de 2021. Eles adquiriram a Drizly  por $1.1Bilhão. A empresa está no mercado de bebidas alcoólicas que oferece uma variedade de cervejas, vinhos e destilados online e realiza entregas. A ideia agora é adicionar a seleção de bebidas alcoólicas do Drizly ao aplicativo Uber Eats, junto com as refeições e mantimentos.
+
+    A Uber adquiriu 13 organizações nos últimos anos. Sua aquisição mais recente foi “Drizly”, em 2 de fevereiro de 2021. Eles adquiriram a Drizly  por $1.1Bilhão. A empresa está no mercado de bebidas alcoólicas que oferece uma variedade de cervejas, vinhos e destilados online e realiza entregas. A ideia agora é adicionar a seleção de bebidas alcoólicas do Drizly ao aplicativo Uber Eats, junto com as refeições e mantimentos.
 
 ![](https://lh5.googleusercontent.com/GB3CSzwU1X3Ikw03acFsg_PzFGCnDKBdDORxJ7xout24PnchekBRXiqicXNlHEBMnOUBAOViTk_FbOubIVxN6XTY_yL00En6sE5YbYtz)
  
 
 
+Atualmente, a avaliação do valor da empresa gira em torno de $ 120 Bilhões de dólares (Fonte - Bloomberg)
 
 Referências:
  
