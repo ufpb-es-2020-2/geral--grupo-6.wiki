@@ -5,12 +5,12 @@ Welcome to the geral--grupo-6 wiki!
 ## Sumário
 
 [![Apresentação Badge](https://img.shields.io/badge/-Apresentação-gray)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Home/_edit#apresenta%C3%A7%C3%A3o)
-<br>
-[![Requisitos Funcionais Badge](https://img.shields.io/badge/-Requisitos%20Funcionais-green)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Requisitos-Funcionais)
-<br>
-[![Requisitos Não Funcionais Badge](https://img.shields.io/badge/-Requisitos%20N%C3%A3o%20Funcionais-red)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Requisitos-N%C3%A3o-Funcionais)
+[![Modelo de Negocio Badge](https://img.shields.io/badge/-Modelo%20de%20Negocio-green)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Requisitos-Funcionais)
+[![Desenvolvimento de Software Badge](https://img.shields.io/badge/-Desenvolvimento%20de%20Software-blue)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Requisitos-N%C3%A3o-Funcionais)
+[![Requisitos Funcionais e Não Funcionais Badge](https://img.shields.io/badge/-Requisitos%20Funcionais%20e%20N%C3%A3o%20Funcionais-red)](https://github.com/ufpb-es-2020-2/geral--grupo-6/wiki/Requisitos-N%C3%A3o-Funcionais)
 
 ## Apresentação
+📚 Acesso para o Slide de apresentação:
 [Apresentação - Uber](https://docs.google.com/presentation/d/1-U40vbOWPS3WsFgUajgTA6Y3mEwgcYrkYWqTd_xAS1A/edit?usp=sharing)
 
 <p align="justify">Uber é uma plataforma de prestação de serviços na área do transporte privado urbano, na qual, permite a busca de motoristas baseados na localização, oferecendo um serviço semelhante ao táxi. No sistema é possível visualizar em tempo real os veículos próximos a localização definida, escolher o ponto de partida/destino, escolher o tipo do serviço (viagem, comida, entrega e mercado), chat e efetuar pagamentos.</p>
